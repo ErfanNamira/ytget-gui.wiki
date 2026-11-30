@@ -1,0 +1,17 @@
+**YTGet Wiki**
+
+- [Home](./Home)
+- [Installation](./Installation)
+- [Getting Started](./Getting-Started)
+- [Recording Types & Formats](./Recording-Types-and-Formats)
+- [Queue Management](./Queue-Management)
+- [Tools](./Tools)
+  - [Lyrics Tool](./Lyrics-Tool)
+  - [Spotify & SpotDL](./Spotify-and-SpotDL)
+- [Preferences](./Preferences)
+- [Automation](./Automation)
+- [Network & Privacy](./Network-and-Privacy)
+- [Keyboard Shortcuts](./Keyboard-Shortcuts)
+- [Troubleshooting](./Troubleshooting)
+- [FAQ](./FAQ)
+- [Development](./Development)

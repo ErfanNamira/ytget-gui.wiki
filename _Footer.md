@@ -1,0 +1,1 @@
+[Report an issue](https://github.com/ErfanNamira/ytget-gui/issues) · [Releases](https://github.com/ErfanNamira/ytget-gui/releases) · [Website](https://erfannamira.github.io/ytget-gui/) — MIT License, © Namira
